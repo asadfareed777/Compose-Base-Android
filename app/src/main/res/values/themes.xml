@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.ComposeCatchup" parent="Theme.MaterialComponents.Light" />
+</resources>
